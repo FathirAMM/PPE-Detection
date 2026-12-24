@@ -1,0 +1,6 @@
+.git
+__pycache__/
+*.pt
+sample_videos/
+tests/
+.venv/
